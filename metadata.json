@@ -1,0 +1,8 @@
+{
+  "name": "Degitalina Agency",
+  "description": "Premium Digital Agency specializing in Web Design, SEO, Branding and Digital Marketing",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
