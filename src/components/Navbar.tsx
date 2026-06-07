@@ -31,7 +31,7 @@ export function Navbar() {
       animate={{ y: 0 }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'px-6 md:px-10 py-4 glass border-x-0 border-t-0' : 'px-6 md:px-10 py-6 border-b border-white/10 backdrop-blur-md bg-white/5'
+        scrolled ? 'px-6 md:px-10 py-4 glass-dark lg:glass border-x-0 border-t-0' : 'px-6 md:px-10 py-6 border-b border-white/10 backdrop-blur-md bg-white/5'
       }`}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
@@ -93,7 +93,7 @@ export function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden glass border-t border-gray-800 overflow-hidden"
+            className="lg:hidden glass-dark lg:glass border-t border-gray-800 overflow-hidden"
           >
             <div className="px-6 py-8 flex flex-col gap-6">
               {navLinks.map((link) => (
