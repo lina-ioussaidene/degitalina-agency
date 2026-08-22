@@ -386,11 +386,11 @@ export function ContactAbout() {
                       </div>
                       <div className="font-medium text-lg text-gray-200 group-hover:text-white transition-colors">@_degitalina_</div>
                    </a>
-                   <a href="https://www.facebook.com/people/Digita-lina/61557602471545/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 glass p-4 rounded-xl max-w-sm group hover:bg-white/10 transition-colors">
+                   <a href="https://www.facebook.com/people/Degitalina/61557602471545/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 glass p-4 rounded-xl max-w-sm group hover:bg-white/10 transition-colors">
                       <div className="w-12 h-12 rounded-full bg-[#1877F2]/10 flex items-center justify-center text-[#1877F2] group-hover:scale-110 transition-transform">
                         <Facebook />
                       </div>
-                      <div className="font-medium text-lg text-gray-200 group-hover:text-white transition-colors">Digita-lina</div>
+                      <div className="font-medium text-lg text-gray-200 group-hover:text-white transition-colors">Degitalina</div>
                    </a>
                 </div>
              </motion.div>

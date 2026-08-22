@@ -25,7 +25,7 @@ export function Footer() {
                <a href="mailto:degitalina@gmail.com" className="w-10 h-10 rounded-full glass hover:bg-white/10 transition-colors flex items-center justify-center text-gray-400 hover:text-white">
                  <Mail size={18} />
                </a>
-               <a href="https://www.facebook.com/people/Digita-lina/61557602471545/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass hover:bg-white/10 transition-colors flex items-center justify-center text-gray-400 hover:text-white">
+               <a href="https://www.facebook.com/people/Degitalina/61557602471545/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass hover:bg-white/10 transition-colors flex items-center justify-center text-gray-400 hover:text-white">
                  <Facebook size={18} />
                </a>
                <a href="https://www.instagram.com/_degitalina_/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass hover:bg-white/10 transition-colors flex items-center justify-center text-gray-400 hover:text-white">
